@@ -1,0 +1,26 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "J-sey Data API",
+    "description": "Pay-per-call data API for AI agents and developers. Covers real estate, company records, patents, court records, forex, clinical trials, and blockchain data. Payments via x402 protocol in USDC, no subscriptions.",
+    "version": "1.0.0",
+    "contact": { "email": "support@jsey.dpdns.org" }
+  },
+  "servers": [{ "url": "https://jsey.dpdns.org" }],
+  "paths": {
+    "/wallet-info": {
+      "get": {
+        "summary": "Wallet risk checker",
+        "description": "Checks wallet risk, approvals, and transaction history across 10 EVM chains and Solana.",
+        "responses": { "200": { "description": "Wallet risk report" } }
+      }
+    },
+    "/token-price": {
+      "get": {
+        "summary": "Token risk scanner",
+        "description": "Scans ERC-20 tokens for rug-pull risk, deployer history, and liquidity data.",
+        "responses": { "200": { "description": "Token risk report" } }
+      }
+    }
+  }
+}
